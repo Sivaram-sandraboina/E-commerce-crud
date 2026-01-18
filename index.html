@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>simple E-COMMERCE APP</title>
+     <link rel="stylesheet" href="style.css">
+
+      </head>
+     <body>
+     <h1>E-COMMERCE APP</h1>
+     <div class ="form">
+     <input type="text" id ="name" placeholder="ENTER PRODUCT NAME">
+     <input type="number" id = "price" placeholder="ENTER PRICE HERE">
+      <button onclick="addProduct()">Add Product</button>
+
+     </div>
+     <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Action</th>
+            </tr>
+
+        </thead>
+        <tbody id = "productList"></tbody>
+     </table>
+      <script src = "script.js"></script>
+    </body>
+</html>
